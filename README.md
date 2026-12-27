@@ -51,6 +51,14 @@ Current test coverage focus:
 - Language toggle behavior
 - Add-habit modal flow
 
+Last local check (27 December 2026): 5 of 5 tests in 2 files passed, and the production build succeeded.
+
+Not covered by tests yet:
+- Editing and deleting habits
+- Ticking days in the tracking grid
+- Streak, best-day and monthly calculations
+- Saving to and loading from `localStorage`
+
 ## Project Structure
 
 ```text
@@ -78,6 +86,8 @@ Smart-Habit-Tracker/
 
 ## Local Development
 
+Requires Node.js 20 or newer.
+
 ```bash
 npm install
 npm run dev
@@ -96,11 +106,14 @@ Every push and pull request to `main` runs:
 - tests (`npm run test:ci`)
 - production build (`npm run build`)
 
+The workflow only checks the code. It does not deploy the site.
+
 ## Known Limitations
 
 - Data is stored locally in the current browser only (no cloud sync/account).
 - Weekly habits currently use the same day-grid UI as daily habits.
 - No export/import backup for user data yet.
+- Clearing the browser data deletes all habits.
 
 ## Future Improvements
 
@@ -109,3 +122,8 @@ Every push and pull request to `main` runs:
 - Add weekly habit-specific visualization
 - Improve accessibility (keyboard navigation and ARIA labels)
 - Add more analytics (trend lines, habit correlations)
+- Add tests for streaks, monthly analytics and stored data
+
+## License
+
+No license has been chosen for this repository yet.
